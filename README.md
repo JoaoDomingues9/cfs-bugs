@@ -9,8 +9,11 @@ Test Oracles* (João Domingues and Nuno Pombo, Universidade da Beira Interior; C
 - 32 bugs reproduce with the developers' own tests and 8 with tests minimally
   adapted to the pre-fix API (constants and names only).
 - Components: cFE (16), osal (11), CF (10), CS (1), MM (1), SC (1).
-- **Core set** (28 bugs): revealed by behaviour assertions only, excluding the weak cases
-  (column `core`).
+- Each bug records, separately, what its failing assertions observe (`assertion_type`) and
+  whether they observe the reported fault (`observes_reported_fault`: 38 of 40 do).
+- **Core set** (28 bugs, column `core`): a conservative subset for evaluating test oracles,
+  revealed only by behaviour assertions that observe the reported fault. The other bugs are
+  valid reproductions too.
 
 ## How a bug is replayed
 
@@ -19,7 +22,8 @@ of the earliest fix commit, with the fix's test files overlaid) and *post-fix* (
 commit). Each version is built inside the cFS bundle of its time (the bundle commit whose
 submodule pointer is the closest ancestor of the pre-fix version), in a Docker image pinned by
 digest, and the component's unit tests run with `ctest`. A bug is **reproduced** when at
-least one test fails before the fix and all tests pass after it; a build failure never counts.
+least one test (a *revealing* test) fails before the fix and passes after it; a build failure
+never counts. Tests that fail on both versions are not revealing.
 The generic `-Werror` flag is removed identically on both sides (old code raises new warnings
 with today's compilers), and three upstream fixes that only affect the build environment are
 applied to both versions (see `NOTICE`).
@@ -68,7 +72,7 @@ GitHub runner. Variables: `IMAGEM` (image tag), `JOBS` (parallel build jobs), `M
 | aarch64 (GitHub Actions, `ubuntu-24.04-arm`) | 40/40 | 37/40 |
 | x86_64 (GitHub Actions, `ubuntu-24.04`) | 40/40 | 39/40 |
 
-Under Clang, `cfs-cf-123` and `cfs-cf-125` reproduce or not depending on the run (undefined behaviour). The GitHub runs used sequential builds (`JOBS=1`): with parallel builds the compiler warnings of different files can interleave in the log, which the classification compares between the two versions.
+Under Clang, `cfs-cf-123` and `cfs-cf-125` reproduce or not depending on the run: other tests in the same executable fail in some runs. The GitHub runs used sequential builds (`JOBS=1`): with parallel builds the compiler warnings of different files can interleave in the log, which the classification compares between the two versions.
 
 ## One command per bug
 
@@ -124,10 +128,11 @@ Under Clang, `cfs-cf-123` and `cfs-cf-125` reproduce or not depending on the run
 | `commit_before`, `commit_after`, `fix_commits` | pre-fix commit, fix commit, all fix commits |
 | `tests`, `triage_patch` | `original` or `adapted`, and the adaptation patch |
 | `revealing_test` | `ctest` executable that reveals the bug |
-| `assertion_type` | `behaviour`, `stub` (call counts on stubs), `crash`, `behaviour+crash`, `mixed` |
+| `assertion_type` | what the failing assertions observe: `behaviour`, `stub` (call counts on stubs), `crash`, `behaviour+crash`, `mixed` |
+| `observes_reported_fault` | `yes` if the failing assertions observe the fault reported in the issue (independent of `assertion_type`) |
 | `event_oracle` | whether the revealing oracle inspects event messages |
 | `requirement_cited` | requirement named in the issue or fix (or a requirements file edited by the fix) |
-| `requirement_link`, `requirement_ids` | manual link to the requirements of release v7.0.1: `cited`, `specifies`, `partial`, `none`, `no_document` |
+| `requirement_sufficiency`, `requirement_ids` | manual, retrospective link to the requirements of release v7.0.1: a requirement `specifies` the violated behaviour, is `partial`, `none` applies, or the component has `no_document` (independent of `requirement_cited`) |
 | `odc_type` | Orthogonal Defect Classification type of the fix |
 | `fix_flight_lines`, `fix_flight_files`, `fix_flight_hunks`, `fix_test_lines` | size of the fix (lines added + removed) in flight code and in test files |
 | `days_to_close` | days from the opening to the closing of the issue |
@@ -138,7 +143,7 @@ Under Clang, `cfs-cf-123` and `cfs-cf-125` reproduce or not depending on the run
 
 ## Known limitations
 
-- 3 bugs reproduce reliably only with GCC (undefined behaviour): `cfs-cf-123`, `cfs-cf-125`, `cfs-cfe-1071`.
+- 3 bugs reproduce reliably only with GCC (see `notes`): `cfs-cf-123`, `cfs-cf-125`, `cfs-cfe-1071`.
   Under Clang their outcome can vary from run to run.
 - 10 OSAL tests that cannot run on aarch64 are excluded on every platform (list in
   `scripts/bugs-reproduzir.py`, `EXCLUIR`).
