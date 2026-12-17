@@ -1,0 +1,216 @@
+bug_id,ctest_test,outcome_before,ut_case,file,line,test_function,assertion
+cfs-cf-117,coverage-cf-cf_cmd,fail,11,cf_test_utils.c,97,Test_CF_CmdTxFile,Generated event: CF_EID_INF_CMD_TX_FILE (118)
+cfs-cf-117,coverage-cf-cf_cmd,fail,11,cf_cmd_tests.c,662,Test_CF_CmdTxFile,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,21,cf_test_utils.c,97,Test_CF_CmdFreeze_Set_frozen_To_1_AndAcceptCommand,Generated event: CF_EID_INF_CMD_FREEZE (120)
+cfs-cf-117,coverage-cf-cf_cmd,fail,21,cf_cmd_tests.c,1065,Test_CF_CmdFreeze_Set_frozen_To_1_AndAcceptCommand,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,23,cf_test_utils.c,97,Test_CF_CmdThaw_Set_frozen_To_0_AndAcceptCommand,Generated event: CF_EID_INF_CMD_THAW (121)
+cfs-cf-117,coverage-cf-cf_cmd,fail,23,cf_cmd_tests.c,1135,Test_CF_CmdThaw_Set_frozen_To_0_AndAcceptCommand,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,34,cf_test_utils.c,97,Test_CF_DoSuspRes,Generated event: CF_EID_INF_CMD_SUSPRES (114)
+cfs-cf-117,coverage-cf-cf_cmd,fail,34,cf_test_utils.c,97,Test_CF_DoSuspRes,Generated event: CF_EID_INF_CMD_SUSPRES (114)
+cfs-cf-117,coverage-cf-cf_cmd,fail,34,cf_cmd_tests.c,1511,Test_CF_DoSuspRes,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,34,cf_cmd_tests.c,1532,Test_CF_DoSuspRes,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,39,cf_test_utils.c,97,Test_CF_CmdCancel_Call_CF_CmdAcc,Generated event: CF_EID_INF_CMD_CANCEL (122)
+cfs-cf-117,coverage-cf-cf_cmd,fail,39,cf_cmd_tests.c,1655,Test_CF_CmdCancel_Call_CF_CmdAcc,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,42,cf_test_utils.c,97,Test_CF_CmdAbandon_Call_CF_CmdAcc,Generated event: CF_EID_INF_CMD_ABANDON (123)
+cfs-cf-117,coverage-cf-cf_cmd,fail,42,cf_cmd_tests.c,1729,Test_CF_CmdAbandon_Call_CF_CmdAcc,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,44,cf_test_utils.c,97,Test_CF_CmdEnableDequeue_CmdAcc,Generated event: CF_EID_INF_CMD_ENABLE_DEQUEUE (124)
+cfs-cf-117,coverage-cf-cf_cmd,fail,44,cf_cmd_tests.c,1825,Test_CF_CmdEnableDequeue_CmdAcc,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,46,cf_test_utils.c,97,Test_CF_CmdDisableDequeue_CmdAcc,Generated event: CF_EID_INF_CMD_DISABLE_DEQUEUE (125)
+cfs-cf-117,coverage-cf-cf_cmd,fail,46,cf_cmd_tests.c,1902,Test_CF_CmdDisableDequeue_CmdAcc,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,64,cf_test_utils.c,97,Test_CF_CmdPurgeQueue_SuccessWhenActionSuccess,Generated event: CF_EID_INF_CMD_PURGE_QUEUE (128)
+cfs-cf-117,coverage-cf-cf_cmd,fail,64,cf_cmd_tests.c,2538,Test_CF_CmdPurgeQueue_SuccessWhenActionSuccess,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,77,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_All,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,77,cf_cmd_tests.c,3210,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_All,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,78,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_History,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,78,cf_cmd_tests.c,3262,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_History,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,79,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_Active,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,79,cf_cmd_tests.c,3314,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_Active,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,80,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_Pend,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,80,cf_cmd_tests.c,3366,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_AllAnd_q_Pend,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,81,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_UpAnd_q_All,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,81,cf_cmd_tests.c,3423,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_UpAnd_q_All,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,82,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_UpAnd_q_History,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,82,cf_cmd_tests.c,3475,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_UpAnd_q_History,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,83,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_UpAnd_q_Active,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,83,cf_cmd_tests.c,3527,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_UpAnd_q_Active,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,84,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_All,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,84,cf_cmd_tests.c,3581,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_All,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,85,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_History,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,85,cf_cmd_tests.c,3633,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_History,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,86,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_Active,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,86,cf_cmd_tests.c,3685,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_Active,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,87,cf_test_utils.c,97,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_Pend,Generated event: CF_EID_INF_CMD_WQ (115)
+cfs-cf-117,coverage-cf-cf_cmd,fail,87,cf_cmd_tests.c,3737,Test_CF_CmdWriteQueue_SuccessCall_CF_CmdAcc_type_DownAnd_q_Pend,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,98,cf_test_utils.c,97,Test_CF_CmdEnableEngine_WithEngineNotEnableInitSuccessAndIncrementCmdAccCounter,Generated event: CF_EID_INF_CMD_ENABLE_ENGINE (116)
+cfs-cf-117,coverage-cf-cf_cmd,fail,98,cf_cmd_tests.c,4056,Test_CF_CmdEnableEngine_WithEngineNotEnableInitSuccessAndIncrementCmdAccCounter,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-117,coverage-cf-cf_cmd,fail,101,cf_test_utils.c,97,Test_CF_CmdDisableEngine_SuccessWhenEngineEnabledAndIncrementCmdAccCounter,Generated event: CF_EID_INF_CMD_DISABLE_ENGINE (117)
+cfs-cf-117,coverage-cf-cf_cmd,fail,101,cf_cmd_tests.c,4146,Test_CF_CmdDisableEngine_SuccessWhenEngineEnabledAndIncrementCmdAccCounter,CallCount CFE_EVS_SendEvent() (0) == 1 (1)
+cfs-cf-118,coverage-cf-cf_cmd,fail,11,cf_test_utils.c,97,Test_CF_CmdTxFile,Generated event: CF_EID_ERR_CMD_TX_FILE (157)
+cfs-cf-118,coverage-cf-cf_cmd,fail,12,cf_test_utils.c,97,Test_CF_CmdPlaybackDir,Generated event: CF_EID_ERR_CMD_PLAYBACK_DIR (158)
+cfs-cf-118,coverage-cf-cf_cmd,fail,22,cf_test_utils.c,97,Test_CF_CmdFreeze_Set_frozen_To_1_AndRejectCommand,Generated event: CF_EID_ERR_CMD_FREEZE (159)
+cfs-cf-118,coverage-cf-cf_cmd,fail,24,cf_test_utils.c,97,Test_CF_CmdThaw_Set_frozen_To_0_AndRejectCommand,Generated event: CF_EID_ERR_CMD_THAW (160)
+cfs-cf-118,coverage-cf-cf_cmd,fail,38,cf_test_utils.c,97,Test_CF_CmdCancel_Call_CF_CmdRej,Generated event: CF_EID_ERR_CMD_CANCEL_CHAN (155)
+cfs-cf-118,coverage-cf-cf_cmd,fail,41,cf_test_utils.c,97,Test_CF_CmdAbandon_Call_CF_CmdRej,Generated event: CF_EID_ERR_CMD_ABANDON_CHAN (156)
+cfs-cf-118,coverage-cf-cf_cmd,fail,45,cf_test_utils.c,97,Test_CF_CmdEnableDequeue_CmdRej,Generated event: CF_EID_ERR_CMD_ENABLE_DEQUEUE (161)
+cfs-cf-118,coverage-cf-cf_cmd,fail,47,cf_test_utils.c,97,Test_CF_CmdDisableDequeue_CmdRej,Generated event: CF_EID_ERR_CMD_DISABLE_DEQUEUE (162)
+cfs-cf-118,coverage-cf-cf_cmd,fail,53,cf_test_utils.c,97,Test_CF_CmdEnablePolldir_FailWhenActionFail,Generated event: CF_EID_ERR_CMD_ENABLE_POLLDIR (163)
+cfs-cf-118,coverage-cf-cf_cmd,fail,55,cf_test_utils.c,97,Test_CF_CmdDisablePolldir_FailWhenActionFail,Generated event: CF_EID_ERR_CMD_DISABLE_POLLDIR (164)
+cfs-cf-118,coverage-cf-cf_cmd,fail,63,cf_test_utils.c,97,Test_CF_CmdPurgeQueue_FailWhenActionFail,Generated event: CF_EID_ERR_CMD_PURGE_QUEUE (165)
+cfs-cf-123,coverage-cf-cf_cmd,fail,13,cf_test_utils.c,78,Test_CF_CmdTxFile,Generated event: CF_EID_ERR_CMD_BAD_PARAM (139)
+cfs-cf-123,coverage-cf-cf_cmd,fail,13,cf_test_utils.c,78,Test_CF_CmdTxFile,Generated event: CF_EID_ERR_CMD_BAD_PARAM (139)
+cfs-cf-123,coverage-cf-cf_cmd,fail,13,cf_test_utils.c,78,Test_CF_CmdTxFile,Generated event: CF_EID_ERR_CMD_BAD_PARAM (139)
+cfs-cf-123,coverage-cf-cf_cmd,fail,13,cf_cmd_tests.c,701,Test_CF_CmdTxFile,CF_AppData.hk.counters.err (0) == 1 (1)
+cfs-cf-123,coverage-cf-cf_cmd,fail,13,cf_cmd_tests.c,709,Test_CF_CmdTxFile,CF_AppData.hk.counters.err (0) == 2 (2)
+cfs-cf-123,coverage-cf-cf_cmd,fail,13,cf_cmd_tests.c,717,Test_CF_CmdTxFile,CF_AppData.hk.counters.err (0) == 3 (3)
+cfs-cf-123,coverage-cf-cf_cmd,fail,14,cf_test_utils.c,78,Test_CF_CmdPlaybackDir,Generated event: CF_EID_ERR_CMD_BAD_PARAM (139)
+cfs-cf-123,coverage-cf-cf_cmd,fail,14,cf_test_utils.c,78,Test_CF_CmdPlaybackDir,Generated event: CF_EID_ERR_CMD_BAD_PARAM (139)
+cfs-cf-123,coverage-cf-cf_cmd,fail,14,cf_test_utils.c,78,Test_CF_CmdPlaybackDir,Generated event: CF_EID_ERR_CMD_BAD_PARAM (139)
+cfs-cf-123,coverage-cf-cf_cmd,fail,14,cf_cmd_tests.c,749,Test_CF_CmdPlaybackDir,CF_AppData.hk.counters.err (0) == 1 (1)
+cfs-cf-123,coverage-cf-cf_cmd,fail,14,cf_cmd_tests.c,757,Test_CF_CmdPlaybackDir,CF_AppData.hk.counters.err (0) == 2 (2)
+cfs-cf-123,coverage-cf-cf_cmd,fail,14,cf_cmd_tests.c,765,Test_CF_CmdPlaybackDir,CF_AppData.hk.counters.err (0) == 3 (3)
+cfs-cf-125,coverage-cf-cf_cmd,fail,30,cf_cmd_tests.c,1453,Test_CF_TsnChanAction_cmd_chan_Eq_COMPOUND_KEY_TransactionFoundRun_fn_AndReturn_CFE_SUCCESS,"CF_TsnChanAction(arg_cmd, arg_cmdstr, arg_fn, arg_context) (0) == 1 (1)"
+cfs-cf-125,coverage-cf-cf_cmd,fail,37,cf_test_utils.c,78,Test_CF_DoSuspRes,Generated event: CF_EID_ERR_CMD_SUSPRES_SAME (118)
+cfs-cf-125,coverage-cf-cf_cmd,fail,37,cf_cmd_tests.c,1651,Test_CF_DoSuspRes,CF_AppData.hk.counters.err (0) == 1 (1)
+cfs-cf-125,coverage-cf-cf_cmd,fail,37,cf_cmd_tests.c,1677,Test_CF_DoSuspRes,CF_AppData.hk.counters.cmd (1) == 2 (2)
+cfs-cf-125,coverage-cf-cf_cmd,fail,41,cf_cmd_tests.c,1833,Test_CF_CmdCancel_Call_CF_CmdCond_WithNotted_CF_TsnChanAction,CF_AppData.hk.counters.err is 6101 and should be 1 more than 6101
+cfs-cf-125,coverage-cf-cf_cmd,fail,43,cf_cmd_tests.c,1908,Test_CF_CmdAbandon_Call_CF_CmdCond_WithNotted_CF_TsnChanAction,CF_AppData.hk.counters.err is 27404 and should be 1 more than 27404
+cfs-cf-131,coverage-cf-cf_cfdp_r,fail,22,cf_test_utils.c,97,Test_CF_CFDP_R2_RecvMd,Generated event: CF_EID_ERR_CFDP_R_RENAME (83)
+cfs-cf-131,coverage-cf-cf_cfdp_r,fail,22,cf_cfdp_r_tests.c,1049,Test_CF_CFDP_R2_RecvMd,t->state_data.r.cached_pos (1) == 0 (0)
+cfs-cf-131,coverage-cf-cf_cfdp_r,fail,22,cf_cfdp_r_tests.c,1079,Test_CF_CFDP_R2_RecvMd,t->history->cc (0) == CF_CFDP_ConditionCode_FILESTORE_REJECTION (4)
+cfs-cf-172,coverage-cf-cf_cfdp_s,fail,19,cf_test_utils.c,78,Test_CF_CFDP_S2_Nak,Generated event: CF_EID_ERR_CFDP_S_PDU_NAK (101)
+cfs-cf-172,coverage-cf-cf_cfdp_s,fail,19,cf_cfdp_s_tests.c,787,Test_CF_CFDP_S2_Nak,CF_AppData.hk.channel_hk[t->chan_num].counters.recv.error (1) == 2 (2)
+cfs-cf-184,coverage-cf-cf_cfdp,fail,01,cf_cfdp_tests.c,888,Test_CF_CFDP_InitEngine,CF_CFDP_InitEngine() (-17) == 0 (0)
+cfs-cf-184,coverage-cf-cf_cfdp,fail,01,cf_cfdp_tests.c,889,Test_CF_CFDP_InitEngine,CF_AppData.engine.enabled (0) == true (1)
+cfs-cf-377,coverage-cf-cf_cfdp_sbintf,fail,02,cf_cfdp_sbintf_tests.c,377,Test_CF_CFDP_MsgOutGet,CallCount: CFE_EVS_SendEvent() (1) == 0 (0)
+cfs-cf-392,coverage-cf-cf_cfdp,fail,09,cf_cfdp_tests.c,1373,Test_CF_CFDP_ResetTransaction,CallCount: CF_FreeTransaction() (2) == 1 (1)
+cfs-cf-473,coverage-cf-cf_cfdp,fail,39,cf_test_utils.c,93,Test_CF_CFDP_MoveFile,Generated event: CF_EID_INF_CFDP_BUF_EXCEED (166)
+cfs-cfe-1004,cfe-core_es_UT,fail,07,es_UT.c,2983,TestTask,CFE_ES_StartAppCmd - Default Stack Size
+cfs-cfe-101,cfe_core_default_cpu1_sb_UT,fail,08,sb_UT.c,4848,Test_Subscribe_SubscriptionReporting,Test_Subscribe_API - Subscription reporting test
+cfs-cfe-101,cfe_core_default_cpu1_sb_UT,fail,10,sb_UT.c,6047,Test_SendMsg_SequenceCount,Test_SendMsg_API - Telemetry sequence count test
+cfs-cfe-1071,cfe-core_es_UT,fail,02,es_UT.c,1151,TestStartupErrorPaths,"TestStartupErrorPaths - CFE_ES_WaitForSystemState(CFE_ES_SystemState_CORE_READY, 0) returned 1221819904, expected CFE_SUCCESS"
+cfs-cfe-1505,coverage-es-ALL,fail,05,es_UT.c,1860,TestLibs,OS_ModuleSymbolLookup() count (1) == 0 (0)
+cfs-cfe-1505,coverage-es-ALL,fail,05,es_UT.c,1866,TestLibs,OS_ModuleSymbolLookup() count (1) == 0 (0)
+cfs-cfe-1672,coverage-es-ALL,fail,09,es_UT.c,4010,TestAPI,"CFE_ES_GetTaskName(AppName, TaskId, sizeof(AppName)) (-1006632959) == CFE_ES_BAD_ARGUMENT (-1006632950)"
+cfs-cfe-1672,coverage-es-ALL,fail,09,es_UT.c,4012,TestAPI,"CFE_ES_GetTaskName(AppName, TaskId, sizeof(AppName)) (-1006632959) == CFE_STATUS_EXTERNAL_RESOURCE_FAIL (-939524091)"
+cfs-cfe-1952,coverage-sb-ALL,fail,127,sb_UT.c,4575,Test_SB_TransmitMsgPaths_Nominal,Event Not Generated: CFE_SB_MSG_TOO_BIG_EID (1) ==  (0)
+cfs-cfe-1952,coverage-sb-ALL,fail,127,sb_UT.c,4584,Test_SB_TransmitMsgPaths_Nominal,Event Not Generated: CFE_SB_SEND_INV_MSGID_EID (1) ==  (0)
+cfs-cfe-1952,coverage-sb-ALL,fail,127,sb_UT.c,4591,Test_SB_TransmitMsgPaths_Nominal,Event Not Generated: CFE_SB_SEND_BAD_ARG_EID (1) ==  (0)
+cfs-cfe-2067,coverage-sb-ALL,fail,110,sb_UT.c,3739,Test_ReceiveBuffer_Poll,Compare UINT8: CFE_SB_Global.HKTlmMsg.Payload.InternalErrorCounter (1) == 0 (0)
+cfs-cfe-2067,coverage-sb-ALL,fail,111,sb_UT.c,3764,Test_ReceiveBuffer_Timeout,Compare UINT8: CFE_SB_Global.HKTlmMsg.Payload.InternalErrorCounter (1) == 0 (0)
+cfs-cfe-2067,coverage-sb-ALL,fail,113,sb_UT.c,3835,Test_ReceiveBuffer_PendForever,Compare UINT8: CFE_SB_Global.HKTlmMsg.Payload.InternalErrorCounter (1) == 0 (0)
+cfs-cfe-2436,coverage-sb-ALL,fail,50,sb_UT.c,1813,Test_CreatePipe_EmptyPipeName,"CFE_SB_CreatePipe(&PipeId, PipeDepth, PipeName) (0) == CFE_SB_BAD_ARGUMENT (-905969661)"
+cfs-cfe-2436,coverage-sb-ALL,fail,50,sb_UT.c,1815,Test_CreatePipe_EmptyPipeName,CFE_SB_Global.HKTlmMsg.Payload.CreatePipeErrorCounter (0) == 1 (1)
+cfs-cfe-274,cfe_core_default_cpu1_es_UT,fail,08,es_UT.c,4805,TestAPI,AppInfo.NumOfChildTaskss == 2
+cfs-cfe-274,cfe_core_default_cpu1_es_UT,fail,08,es_UT.c,4813,TestAPI,AppInfo.NumOfChildTaskss == 2
+cfs-cfe-297,cfe_core_default_cpu1_sb_UT,fail,14,sb_UT.c,9282,Test_CFE_SB_SetGetCmdCode,Test_CFE_SB_SetGetCmdCode - Command packet with secondary header test
+cfs-cfe-494,cfe_core_default_cpu1_sb_UT,fail,13,sb_UT.c,7927,Test_RcvMsg_GetLastSenderNoValidSender,Test_RcvMsg_API - GetLastSenderId No Valid Sender test
+cfs-cfe-862,cfe-core_sb_UT,fail,88,sb_UT.c,2538,Test_Unsubscribe_NoMatch,"Test_Unsubscribe_NoMatch - event count (sent 6, expected 7)"
+cfs-cfe-915,cfe-core_es_UT,fail,07,es_UT.c,3053,TestTask,CFE_ES_RestartAppCmd - Restart application failed
+cfs-cfe-952,cfe-core_es_UT,fail,04,es_UT.c,1400,TestApps,Return (0) == CFE_STATUS_EXTERNAL_RESOURCE_FAIL (-939524091)
+cfs-cfe-952,cfe-core_es_UT,fail,04,es_UT.c,1401,TestApps,UT_PrintfIsInHistory(UT_OSP_MESSAGES[UT_OSP_CANNOT_FIND_SYMBOL]) (0) != 0
+cfs-cfe-952,cfe-core_es_UT,fail,04,es_UT.c,1417,TestApps,Return (0) == CFE_STATUS_EXTERNAL_RESOURCE_FAIL (-939524091)
+cfs-cfe-952,cfe-core_es_UT,fail,04,es_UT.c,1418,TestApps,UT_PrintfIsInHistory(UT_OSP_MESSAGES[UT_OSP_CANNOT_FIND_SYMBOL]) (0) != 0
+cfs-cfe-952,cfe-core_es_UT,fail,04,es_UT.c,1419,TestApps,UT_PrintfIsInHistory(UT_OSP_MESSAGES[UT_OSP_MODULE_UNLOAD_FAILED]) (0) != 0
+cfs-cfe-952,cfe-core_es_UT,fail,05,es_UT.c,2280,TestLibs,Return (0) == CFE_STATUS_EXTERNAL_RESOURCE_FAIL (-939524091)
+cfs-cfe-986,cfe-core_tbl_UT,fail,02,tbl_UT.c,397,Test_CFE_TBL_InitData,"UT_GetStubCount(UT_KEY(CFE_MSG_Init)) - value 2, expected 3[3]"
+cfs-cfe-996,cfe-core_sb_UT,fail,52,sb_UT.c,1658,Test_CreatePipe_InvalPipeDepth,"CFE_SB_CreatePipe(&PipeIdReturned[1], OS_QUEUE_MAX_DEPTH + 1, ""TestPipeMaxDepPlus1"") - value 0, expected CFE_SB_BAD_ARGUMENT[-905969661]"
+cfs-cs-71,coverage-cs-cs_table_processing,fail,28,cs_table_processing_tests.c,1257,CS_ValidateAppChecksumDefinitionTable_Test_LongName,CS_ValidateAppChecksumDefinitionTable(CS_AppData.DefAppTblPtr) (0) == CS_TABLE_ERROR (-3)
+cfs-cs-71,coverage-cs-cs_table_processing,fail,28,cs_table_processing_tests.c,1260,CS_ValidateAppChecksumDefinitionTable_Test_LongName,CallCount CFE_EVS_SendEvent() (1) == 2 (2)
+cfs-cs-71,coverage-cs-cs_table_processing,fail,28,cs_table_processing_tests.c,1261,CS_ValidateAppChecksumDefinitionTable_Test_LongName,context_CFE_EVS_SendEvent[0].EventID (142) == CS_VAL_APP_DEF_TBL_LONG_NAME_ERR_EID (154)
+cfs-cs-71,coverage-cs-cs_table_processing,fail,28,cs_table_processing_tests.c,1262,CS_ValidateAppChecksumDefinitionTable_Test_LongName,context_CFE_EVS_SendEvent[0].EventType (2) == CFE_EVS_EventType_ERROR (3)
+cfs-cs-71,coverage-cs-cs_table_processing,fail,28,cs_table_processing_tests.c,1263,CS_ValidateAppChecksumDefinitionTable_Test_LongName,context_CFE_EVS_SendEvent[1].EventID (0) == CS_VAL_APP_INF_EID (142)
+cfs-cs-71,coverage-cs-cs_table_processing,fail,28,cs_table_processing_tests.c,1264,CS_ValidateAppChecksumDefinitionTable_Test_LongName,context_CFE_EVS_SendEvent[1].EventType (0) == CFE_EVS_EventType_INFORMATION (2)
+cfs-mm-22,coverage-mm-mm_app,fail,42,mm_app_tests.c,1301,MM_LookupSymbolCmd_Test_Nominal,"Event string matched expected result, 'Symbol Lookup Command: Name = '%s' Addr = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_dump,fail,12,mm_dump_tests.c,576,MM_DumpMemToFileCmd_Test_RAM,"Event string matched expected result, 'Dump Memory To File Command: Dumped %d bytes from address 0x%08X to file '%s''"
+cfs-mm-22,coverage-mm-mm_dump,fail,14,mm_dump_tests.c,712,MM_DumpMemToFileCmd_Test_EEPROM,"Event string matched expected result, 'Dump Memory To File Command: Dumped %d bytes from address 0x%08X to file '%s''"
+cfs-mm-22,coverage-mm-mm_dump,fail,15,mm_dump_tests.c,789,MM_DumpMemToFileCmd_Test_MEM32,"Event string matched expected result, 'Dump Memory To File Command: Dumped %d bytes from address 0x%08X to file '%s''"
+cfs-mm-22,coverage-mm-mm_dump,fail,16,mm_dump_tests.c,866,MM_DumpMemToFileCmd_Test_MEM16,"Event string matched expected result, 'Dump Memory To File Command: Dumped %d bytes from address 0x%08X to file '%s''"
+cfs-mm-22,coverage-mm-mm_dump,fail,17,mm_dump_tests.c,942,MM_DumpMemToFileCmd_Test_MEM8,"Event string matched expected result, 'Dump Memory To File Command: Dumped %d bytes from address 0x%08X to file '%s''"
+cfs-mm-22,coverage-mm-mm_dump,fail,19,mm_dump_tests.c,1096,MM_DumpMemToFileCmd_Test_CloseError,"Event string matched expected result,"
+cfs-mm-22,coverage-mm-mm_load,fail,01,mm_load_tests.c,249,MM_PokeCmd_Test_EEPROM,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = 32 bits, Data = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,02,mm_load_tests.c,297,MM_PokeCmd_Test_NonEEPROM,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = %d bits, Data = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,07,mm_load_tests.c,474,MM_PokeMem_Test_8bit,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = %d bits, Data = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,08,mm_load_tests.c,519,MM_PokeMem_Test_8bitError,"Event string matched expected result, 'PSP write memory error: RC=0x%08X, Address=0x%08X, MemType=MEM%d'"
+cfs-mm-22,coverage-mm-mm_load,fail,09,mm_load_tests.c,566,MM_PokeMem_Test_16bit,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = %d bits, Data = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,10,mm_load_tests.c,611,MM_PokeMem_Test_16bitError,"Event string matched expected result, 'PSP write memory error: RC=0x%08X, Address=0x%08X, MemType=MEM%d'"
+cfs-mm-22,coverage-mm-mm_load,fail,11,mm_load_tests.c,658,MM_PokeMem_Test_32bit,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = %d bits, Data = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,12,mm_load_tests.c,703,MM_PokeMem_Test_32bitError,"Event string matched expected result, 'PSP write memory error: RC=0x%08X, Address=0x%08X, MemType=MEM%d'"
+cfs-mm-22,coverage-mm-mm_load,fail,14,mm_load_tests.c,778,MM_PokeEeprom_Test_8bit,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = 8 bits, Data = 0x%02X'"
+cfs-mm-22,coverage-mm-mm_load,fail,15,mm_load_tests.c,823,MM_PokeEeprom_Test_8bitError,"Event string matched expected result, 'CFE_PSP_EepromWrite8 error received: RC = 0x%08X, Addr = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,16,mm_load_tests.c,870,MM_PokeEeprom_Test_16bit,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = 16 bits, Data = 0x%04X'"
+cfs-mm-22,coverage-mm-mm_load,fail,17,mm_load_tests.c,915,MM_PokeEeprom_Test_16bitError,"Event string matched expected result, 'CFE_PSP_EepromWrite16 error received: RC = 0x%08X, Addr = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,18,mm_load_tests.c,962,MM_PokeEeprom_Test_32bit,"Event string matched expected result, 'Poke Command: Addr = 0x%08X, Size = 32 bits, Data = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,19,mm_load_tests.c,1007,MM_PokeEeprom_Test_32bitError,"Event string matched expected result, 'CFE_PSP_EepromWrite32 error received: RC = 0x%08X, Addr = 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,20,mm_load_tests.c,1067,MM_LoadMemWIDCmd_Test_Nominal,"Event string matched expected result, 'Load Memory WID Command: Wrote %d bytes to address: 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,25,mm_load_tests.c,1295,MM_LoadMemFromFileCmd_Test_RAM,"Event string matched expected result, 'Load Memory From File Command: Loaded %d bytes to address 0x%08X from file '%s''"
+cfs-mm-22,coverage-mm-mm_load,fail,27,mm_load_tests.c,1395,MM_LoadMemFromFileCmd_Test_EEPROM,"Event string matched expected result, 'Load Memory From File Command: Loaded %d bytes to address 0x%08X from file '%s''"
+cfs-mm-22,coverage-mm-mm_load,fail,28,mm_load_tests.c,1453,MM_LoadMemFromFileCmd_Test_MEM32,"Event string matched expected result, 'Load Memory From File Command: Loaded %d bytes to address 0x%08X from file '%s''"
+cfs-mm-22,coverage-mm-mm_load,fail,30,mm_load_tests.c,1558,MM_LoadMemFromFileCmd_Test_MEM16,"Event string matched expected result, 'Load Memory From File Command: Loaded %d bytes to address 0x%08X from file '%s''"
+cfs-mm-22,coverage-mm-mm_load,fail,31,mm_load_tests.c,1615,MM_LoadMemFromFileCmd_Test_MEM8,"Event string matched expected result, 'Load Memory From File Command: Loaded %d bytes to address 0x%08X from file '%s''"
+cfs-mm-22,coverage-mm-mm_load,fail,49,mm_load_tests.c,2441,MM_FillMemCmd_Test_RAM,"Event string matched expected result, 'Fill Memory Command: Filled %d bytes at address: 0x%08X with pattern: 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,50,mm_load_tests.c,2485,MM_FillMemCmd_Test_EEPROM,"Event string matched expected result, 'Fill Memory Command: Filled %d bytes at address: 0x%08X with pattern: 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,51,mm_load_tests.c,2531,MM_FillMemCmd_Test_MEM32,"Event string matched expected result, 'Fill Memory Command: Filled %d bytes at address: 0x%08X with pattern: 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,52,mm_load_tests.c,2577,MM_FillMemCmd_Test_MEM16,"Event string matched expected result, 'Fill Memory Command: Filled %d bytes at address: 0x%08X with pattern: 0x%08X'"
+cfs-mm-22,coverage-mm-mm_load,fail,53,mm_load_tests.c,2621,MM_FillMemCmd_Test_MEM8,"Event string matched expected result, 'Fill Memory Command: Filled %d bytes at address: 0x%08X with pattern: 0x%08X'"
+cfs-mm-22,coverage-mm-mm_utils,fail,09,mm_utils_tests.c,317,MM_VerifyPeekPokeParams_Test_WordWidthAlignmentError,"Event string matched expected result, 'Data and address not 16 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,10,mm_utils_tests.c,353,MM_VerifyPeekPokeParams_Test_DWordWidthAlignmentError,"Event string matched expected result, 'Data and address not 32 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,14,mm_utils_tests.c,476,MM_VerifyPeekPokeParams_Test_RAMValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = MEM_RAM'"
+cfs-mm-22,coverage-mm-mm_utils,fail,15,mm_utils_tests.c,515,MM_VerifyPeekPokeParams_Test_EEPROMValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = MEM_EEPROM'"
+cfs-mm-22,coverage-mm-mm_utils,fail,16,mm_utils_tests.c,554,MM_VerifyPeekPokeParams_Test_MEM32ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = MEM32'"
+cfs-mm-22,coverage-mm-mm_utils,fail,18,mm_utils_tests.c,593,MM_VerifyPeekPokeParams_Test_MEM16ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = MEM16'"
+cfs-mm-22,coverage-mm-mm_utils,fail,20,mm_utils_tests.c,632,MM_VerifyPeekPokeParams_Test_MEM8ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = MEM8'"
+cfs-mm-22,coverage-mm-mm_utils,fail,23,mm_utils_tests.c,816,MM_VerifyLoadDumpParams_Test_LoadRAMValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,26,mm_utils_tests.c,924,MM_VerifyLoadDumpParams_Test_LoadEEPROMValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,29,mm_utils_tests.c,1032,MM_VerifyLoadDumpParams_Test_LoadMEM32ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,32,mm_utils_tests.c,1137,MM_VerifyLoadDumpParams_Test_LoadMEM32AlignmentError,"Event string matched expected result, 'Data and address not 32 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,33,mm_utils_tests.c,1175,MM_VerifyLoadDumpParams_Test_LoadMEM16ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,36,mm_utils_tests.c,1280,MM_VerifyLoadDumpParams_Test_LoadMEM16AlignmentError,"Event string matched expected result, 'Data and address not 16 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,37,mm_utils_tests.c,1318,MM_VerifyLoadDumpParams_Test_LoadMEM8ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,46,mm_utils_tests.c,1610,MM_VerifyLoadDumpParams_Test_DumpRAMRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,49,mm_utils_tests.c,1721,MM_VerifyLoadDumpParams_Test_DumpEEPROMRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,52,mm_utils_tests.c,1832,MM_VerifyLoadDumpParams_Test_DumpMEM32RangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,55,mm_utils_tests.c,1940,MM_VerifyLoadDumpParams_Test_DumpMEM32AlignmentError,"Event string matched expected result, 'Data and address not 32 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,56,mm_utils_tests.c,1979,MM_VerifyLoadDumpParams_Test_DumpMEM16RangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,59,mm_utils_tests.c,2087,MM_VerifyLoadDumpParams_Test_DumpMEM16AlignmentError,"Event string matched expected result, 'Data and address not 16 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,60,mm_utils_tests.c,2126,MM_VerifyLoadDumpParams_Test_DumpMEM8RangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,72,mm_utils_tests.c,2469,MM_VerifyLoadDumpParams_Test_DumpEventRAMRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,73,mm_utils_tests.c,2508,MM_VerifyLoadDumpParams_Test_DumpEventEEPROMRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,74,mm_utils_tests.c,2547,MM_VerifyLoadDumpParams_Test_DumpEventMEM32RangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,75,mm_utils_tests.c,2583,MM_VerifyLoadDumpParams_Test_DumpEventMEM32AlignmentError,"Event string matched expected result, 'Data and address not 32 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,76,mm_utils_tests.c,2622,MM_VerifyLoadDumpParams_Test_DumpEventMEM16RangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,77,mm_utils_tests.c,2658,MM_VerifyLoadDumpParams_Test_DumpEventMEM16AlignmentError,"Event string matched expected result, 'Data and address not 16 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,78,mm_utils_tests.c,2697,MM_VerifyLoadDumpParams_Test_DumpEventMEM8RangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,80,mm_utils_tests.c,2776,MM_VerifyLoadDumpParams_Test_FillRAMValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,83,mm_utils_tests.c,2884,MM_VerifyLoadDumpParams_Test_FillEEPROMValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,86,mm_utils_tests.c,2992,MM_VerifyLoadDumpParams_Test_FillMEM32ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,89,mm_utils_tests.c,3097,MM_VerifyLoadDumpParams_Test_FillMEM32AlignmentError,"Event string matched expected result, 'Data and address not 32 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,90,mm_utils_tests.c,3135,MM_VerifyLoadDumpParams_Test_FillMEM16ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,93,mm_utils_tests.c,3240,MM_VerifyLoadDumpParams_Test_FillMEM16AlignmentError,"Event string matched expected result, 'Data and address not 16 bit aligned: Addr = 0x%08X Size = %d'"
+cfs-mm-22,coverage-mm-mm_utils,fail,94,mm_utils_tests.c,3278,MM_VerifyLoadDumpParams_Test_FillMEM8ValidateRangeError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-mm-22,coverage-mm-mm_utils,fail,99,mm_utils_tests.c,3443,MM_VerifyLoadDumpParams_Test_WIDMemValidateError,"Event string matched expected result, 'CFE_PSP_MemValidateRange error received: RC = 0x%08X Addr = 0x%08X Size = %d MemType = %s'"
+cfs-osal-1087,coverage-vxworks-timebase,fail,02,coveragetest-timebase.c,181,Test_OS_TimeBaseCreate_Impl,"timer successfully registered, no signal"
+cfs-osal-1087,coverage-vxworks-timebase,fail,04,coveragetest-timebase.c,231,Test_OS_TimeBaseSet_Impl,"OS_TimeBaseSet_Impl(&token, 1, 1) (-28) == OS_SUCCESS (0)"
+cfs-osal-1222,coverage-shared-file,crash,,,,,
+cfs-osal-445,coverage-shared-idmap,crash,,,,,
+cfs-osal-445,coverage-shared-timebase,crash,,,,,
+cfs-osal-453,coverage-vxworks-bsd-select,fail,01,coveragetest-bsd-select.c,44,Test_OS_SelectSingle_Impl,"OS_SelectSingle_Impl(StreamID, &SelectFlags, 0) (0) == OS_ERR_OPERATION_NOT_SUPPORTED (-3"
+cfs-osal-506,coverage-shared-task,fail,03,coveragetest-task.c,115,Test_OS_TaskCreate,"OS_TaskCreate(&objid, ""UT"", UT_TestHook, NULL, 0, 0, 0) (0) == OS_ERROR (-1)"
+cfs-osal-544,coverage-shared-sockets,fail,08,coveragetest-sockets.c,343,Test_OS_SocketSendTo,OS_SocketSendTo(NULL) (0) == OS_INVALID_POINTER
+cfs-osal-580,coverage-vxworks-filesys,fail,06,coveragetest-filesys.c,154,Test_OS_FileSysMountVolume_Impl,OS_FileSysMountVolume_Impl(&token) (0) == OS_FS_ERR_DRIVE_NOT_CREATED (-106)
+cfs-osal-580,coverage-vxworks-filesys,fail,06,coveragetest-filesys.c,158,Test_OS_FileSysMountVolume_Impl,OS_FileSysMountVolume_Impl(&token) (0) == OS_FS_ERR_PATH_INVALID (-108)
+cfs-osal-664,bin-sem-test,timeout,,,,,
+cfs-osal-664,osal_timer_UT,timeout,,,,,
+cfs-osal-664,queue-timeout-test,timeout,,,,,
+cfs-osal-664,timer-add-api-test,fail,01,timer-add-api-test.c,171,TestTimerAddApi,Timer 0 count >= 58
+cfs-osal-664,timer-add-api-test,fail,01,timer-add-api-test.c,171,TestTimerAddApi,Timer 1 count >= 68
+cfs-osal-664,timer-add-api-test,fail,01,timer-add-api-test.c,171,TestTimerAddApi,Timer 2 count >= 31
+cfs-osal-664,timer-add-api-test,fail,01,timer-add-api-test.c,171,TestTimerAddApi,Timer 3 count >= 41
+cfs-osal-708,coverage-vxworks-posix-files,fail,03,coveragetest-posix-files.c,121,Test_OS_FileChmod_Impl,"OS_FileChmod_Impl(""local"", OS_READ_WRITE) (-1) == OS_ERR_NOT_IMPLEMENTED (-28)"
+cfs-osal-808,coverage-shared-filesys,fail,02,coveragetest-filesys.c,68,Test_OS_FileSysAddFixedMap,"OS_FileSysAddFixedMap(&id, ""/phys"", ""/virt"") (0) == OS_ERR_NAME_TOO_LONG (-13)"
+cfs-osal-808,coverage-shared-filesys,fail,11,coveragetest-filesys.c,436,Test_OS_TranslatePath,OS_TranslatePath() (0) == OS_FS_ERR_PATH_TOO_LONG
+cfs-osal-808,coverage-shared-filesys,fail,11,coveragetest-filesys.c,447,Test_OS_TranslatePath,OS_TranslatePath(/cf/test) (0) == OS_FS_ERR_NAME_TOO_LONG
+cfs-osal-808,coverage-shared-filesys,fail,11,coveragetest-filesys.c,463,Test_OS_TranslatePath,OS_TranslatePath(/cf/test) (0) == OS_FS_ERR_PATH_INVALID
+cfs-osal-808,coverage-shared-filesys,fail,11,coveragetest-filesys.c,469,Test_OS_TranslatePath,OS_TranslatePath(/cf/test) (0) == OS_FS_ERR_PATH_TOO_LONG
+cfs-osal-808,coverage-vxworks-symtab,fail,01,coveragetest-symtab.c,73,Test_OS_SymTableIterator_Impl,"UT_SymTabTest_CallIteratorFunc(""ut"", &Data, 100, 1000) (1) == false (0)"
+cfs-osal-921,coverage-vxworks-bsd-select,fail,02,coveragetest-bsd-select.c,147,Test_OS_SelectMultiple_Impl,"OS_SelectMultiple_Impl(&ReadSet, &WriteSet, 0) (-4) == OS_ERR_OPERATION_NOT_SUPPORTED (-38)"
+cfs-sc-118,coverage-sc-sc_loads,crash,,,,,

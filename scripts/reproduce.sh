@@ -1,18 +1,41 @@
 #!/usr/bin/env bash
 # Replay one bug of the dataset (or all of them) in the Docker image.
-#   scripts/reproduce.sh <bug_id> [--clang]     e.g. scripts/reproduce.sh cfs-cfe-2436
+#   scripts/reproduce.sh <bug_id> [--clang] [--test PATH=FILE ...]
 #   scripts/reproduce.sh --all [--clang]
+# --test replaces the component's test file PATH (relative to the component, as in git) with the
+# local FILE in both versions, after the fix's tests and any triage patch: use it to ask whether
+# your own test reveals the bug (it does if the outcome is "reproduzido"). Repeatable.
 # Environment: IMAGEM (image tag, default cfs-bugs), JOBS (default: nproc), MEMORIA (default 8g).
 # Prints the outcome (reproduced / not_reproduced / ...) and where the CSV and the logs are.
 set -euo pipefail
+chamada=$PWD   # relative --test files are resolved from where the script was called
 cd "$(dirname "$0")/.."
 export IMAGEM=${IMAGEM:-cfs-bugs}
 export JOBS=${JOBS:-$(nproc)}
 export MEMORIA=${MEMORIA:-8g}
 
-alvo=${1:?usage: scripts/reproduce.sh <bug_id>|--all [--clang]}
+alvo=${1:?usage: scripts/reproduce.sh <bug_id>|--all [--clang] [--test PATH=FILE ...]}
+shift
 comp=gcc
-[ "${2:-}" = "--clang" ] && comp=clang
+BUGS_TESTE=
+while [ $# -gt 0 ]; do
+  case $1 in
+    --clang) comp=clang ;;
+    --test)
+      par=${2:?--test needs PATH=FILE}
+      caminho=${par%%=*}; ficheiro=${par#*=}
+      case $ficheiro in /*) ;; *) ficheiro=$chamada/$ficheiro ;; esac
+      [ -f "$ficheiro" ] || { echo "no such file: $ficheiro" >&2; exit 1; }
+      BUGS_TESTE="$BUGS_TESTE$caminho=$ficheiro;"
+      shift ;;
+    *) echo "unknown option: $1" >&2; exit 1 ;;
+  esac
+  shift
+done
+export BUGS_TESTE
+if [ -n "$BUGS_TESTE" ] && [ "$alvo" = "--all" ]; then
+  echo "--test needs a single bug_id" >&2; exit 1
+fi
 case $comp in
   gcc)   export BUGS_CC=/w/scripts/gcc-sem-werror ;;
   clang) export BUGS_CC=/w/scripts/clang-bin/clang-18-sem-werror ;;

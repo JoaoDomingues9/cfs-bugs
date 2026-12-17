@@ -4,3 +4,4 @@ resultados/brutos/
 resultados/ci/
 __pycache__/
 .DS_Store
+resultados/local/

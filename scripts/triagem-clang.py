@@ -36,12 +36,14 @@ def correr(pac, alvo, antes, depois, fich, patch, logdir, nome):
     na = br.preparar(pac, alvo, antes, (depois, fich))
     if not aplicar(alvo, patch):
         r["notas"].append("patch da triagem NÃO aplicado no antes")
+    na += br.sobrepor_utilizador(alvo)
     r["antes"] = br.build_e_testes(alvo, logdir, "antes", nome)
     nd = br.preparar(pac, alvo, depois)
     ok = aplicar(alvo, patch)
+    nd += br.sobrepor_utilizador(alvo)
     r["depois"] = br.build_e_testes(alvo, logdir, "depois", nome) if ok else {"build_ok": False}
     if not r["depois"]["build_ok"]:
-        nd = br.preparar(pac, alvo, depois)
+        nd = br.preparar(pac, alvo, depois) + br.sobrepor_utilizador(alvo)
         r["depois"] = br.build_e_testes(alvo, logdir, "depois-original", nome)
         r["notas"].append("depois com os testes originais da correção (o teste adaptado não "
                           "compila na correção)" if ok else "patch não aplicável ao depois")

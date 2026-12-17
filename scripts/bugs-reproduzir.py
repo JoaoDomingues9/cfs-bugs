@@ -414,11 +414,25 @@ def pacote_da_epoca(alvo, sha_antes, posterior=None):
     return c, f"pacote da época {c[:10]} (por data; {alvo} ainda não estava no pacote)"
 
 
+def sobrepor_utilizador(alvo):
+    """Testes do utilizador (scripts/reproduce.sh --test CAMINHO=FICHEIRO): BUGS_TESTE tem
+    pares caminho-no-componente=ficheiro-local separados por ';'. Cada ficheiro substitui o do
+    componente nas duas versões, depois dos testes da correção (e do patch da triagem)."""
+    notas = []
+    for par in filter(None, os.environ.get("BUGS_TESTE", "").split(";")):
+        rel, local = par.split("=", 1)
+        destino = BUNDLE / alvo / rel
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(local, destino)
+        notas.append(f"teste do utilizador: {rel} <- {local}")
+    return notas
+
+
 def correr_versoes(caso, pacote, alvo, antes, depois, fich_teste, logdir, nome):
     r = {"pacote": pacote, "notas": [], "alvo": alvo, "fich_teste": fich_teste}
-    na = preparar(pacote, alvo, antes, (depois, fich_teste))
+    na = preparar(pacote, alvo, antes, (depois, fich_teste)) + sobrepor_utilizador(alvo)
     r["antes"] = build_e_testes(alvo, logdir, "antes", nome)
-    nd = preparar(pacote, alvo, depois)
+    nd = preparar(pacote, alvo, depois) + sobrepor_utilizador(alvo)
     r["depois"] = build_e_testes(alvo, logdir, "depois", nome)
     r["notas"] = [n for n in na if n in nd] + [f"só antes: {n}" for n in na if n not in nd] + \
                  [f"só depois: {n}" for n in nd if n not in na]

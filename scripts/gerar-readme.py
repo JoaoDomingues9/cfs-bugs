@@ -24,7 +24,7 @@ Dataset and reproduction package of **{n} real bugs** from NASA's core Flight Sy
 each revealed by a unit test that fails before the fix and passes after it. Companion
 artifact of *Reproducible Bugs in NASA's core Flight System: A Dataset and Challenges for
 Test Oracles* (João Domingues and Nuno Pombo, Universidade da Beira Interior; CASE2Space
-2027 @ ICSE, under review).
+2027 @ ICSE, accepted).
 
 - {orig} bugs reproduce with the developers' own tests and {n - orig} with tests minimally
   adapted to the pre-fix API (constants and names only).
@@ -53,6 +53,7 @@ applied to both versions (see `NOTICE`).
 | Path | What |
 |---|---|
 | `bugs-cfs.csv` | one row per bug (columns below) |
+| `revealing-assertions.csv` | the test functions and assertions that reveal each bug (see below) |
 | `docker/Dockerfile` | Ubuntu 24.04 pinned by digest, GCC 13.3.0, Clang 18.1.3, CMake 3.28, lcov 2.0 |
 | `cFS/` | the cFS bundle at `v7.0.1` (git submodule; the full history of every component is needed) |
 | `scripts/reproduce.sh` | replays one bug (or all) |
@@ -100,6 +101,45 @@ Under Clang, `cfs-cf-123` and `cfs-cf-125` reproduce or not depending on the run
 |---|---|---|---|---|---|---|
 {linhas}
 
+## Using the dataset with your own tests
+
+`--test PATH=FILE` replaces the component's test file `PATH` (relative to the component, as
+in git) with your local `FILE` in **both** versions, after the fix's tests (and, for adapted
+bugs, the triage patch). Your test reveals the bug if the outcome is `reproduzido`: some test
+fails on the pre-fix version and passes on the post-fix version. Start from the pre-fix
+version of the file, so that the fix's own tests do not count:
+
+    # pre-fix version of the Software Bus unit tests of cfs-cfe-2436 (commit_before in bugs-cfs.csv)
+    git -C cFS/cfe show c1aa16ae647f6ec4b2f23175a120be29034b8462:modules/sb/ut-coverage/sb_UT.c > my_sb_UT.c
+    # ... add your test function to my_sb_UT.c and register it (SB_UT_ADD_SUBTEST) ...
+    scripts/reproduce.sh cfs-cfe-2436 --test modules/sb/ut-coverage/sb_UT.c=my_sb_UT.c
+
+With the unchanged pre-fix file the outcome is `nao_reproduzido`; with one added test that
+calls `CFE_SB_CreatePipe(&PipeId, 1, "")` and expects `CFE_SB_BAD_ARGUMENT` it is
+`reproduzido`, and the CSV names that assertion as the failing one. Repeating this over the
+core set (`core` = `yes`) gives a fault-detection measure for a test generator or an oracle.
+The options combine (`--clang --test ...`), and `--test` can be repeated.
+
+## Revealing tests and assertions
+
+`revealing-assertions.csv` has one row per assertion that fails on the pre-fix version (GCC,
+aarch64, first of the 10 runs of the stability check; the assertions are the same in all
+runs, only the values of `cfs-cfe-1071` vary), or one row per test that crashes or times
+out without a failing assertion.
+
+| Column | Meaning |
+|---|---|
+| `bug_id` | as in `bugs-cfs.csv` |
+| `ctest_test` | `ctest` test that fails before and passes after the fix |
+| `outcome_before` | `fail`, `crash` or `timeout` on the pre-fix version |
+| `ut_case` | UT-Assert test case number in the log |
+| `file`, `line` | where the failing assertion is (for adapted bugs, in the file with the triage patch applied) |
+| `test_function` | the test function; for assertions in helper files (e.g. `cf_test_utils.c`), the test that called the helper |
+| `assertion` | the UT-Assert message, with actual and expected values |
+
+`osal-544`: in the initial replay `select-test` also timed out before the fix, but it passed
+before the fix in all 10 repeated runs, so only `coverage-shared-sockets` is listed.
+
 ## Columns of `bugs-cfs.csv`
 
 | Column | Meaning |
@@ -139,7 +179,7 @@ adaptation patches derive from cFS and are under Apache 2.0 (`NOTICE`).
 
 ## How to cite
 
-See `CITATION.cff`. A DOI (Zenodo) will be added for the camera-ready version.
+See `CITATION.cff`.
 """
 (RAIZ / "README.md").write_text(texto)
 print(f"README.md: {n} bugs, {core} core")
